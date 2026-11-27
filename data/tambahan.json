@@ -6,8 +6,8 @@
     "kecamatan": "Beji",
     "wa": "081319185773",
     "layanan": ["Print"],
-    "lat": null,
-    "lng": null
+    "lat": -6.3393390,
+    "lng": 106.8336162
   },
   {
     "nama": "Buring Copy & Digital Printing",
@@ -16,8 +16,8 @@
     "kecamatan": "Beji",
     "wa": "081584541697",
     "layanan": ["Print"],
-    "lat": null,
-    "lng": null
+    "lat": -6.3484353,
+    "lng": 106.8290400
   },
   {
     "nama": "Anugerah Print Shop 2",
@@ -26,8 +26,8 @@
     "kecamatan": "Beji",
     "wa": "082299993439",
     "layanan": ["Print"],
-    "lat": null,
-    "lng": null
+    "lat": -6.3424224,
+    "lng": 106.8300569
   },
   {
     "nama": "Aladdin Copy & Digital Printing",
@@ -36,7 +36,7 @@
     "kecamatan": "Beji",
     "wa": "085212121331",
     "layanan": ["Print"],
-    "lat": null,
-    "lng": null
+    "lat": -6.3491934,
+    "lng": 106.8229383
   }
 ]
