@@ -1,0 +1,21 @@
+name: Import data OpenStreetMap
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "0 3 1 * *"
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/import-osm.mjs
+      - run: |
+          git config user.name "infocetak-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data public/lokasi.json
+          git commit -m "Update data OSM" || echo "Tidak ada perubahan"
+          git push
